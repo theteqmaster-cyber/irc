@@ -22,10 +22,866 @@
             "category": "Computer Science & IT",
             "id": "fb_6a8bed5a04e91",
             "created_at": "2026-08-24 07:06:02"
+        },
+        {
+            "name": "research methods",
+            "description": "research by tsitsi",
+            "category": "Computer Science & IT",
+            "id": "fb_6a8c1e94988e1",
+            "created_at": "2026-08-24 10:36:04"
         }
     ],
-    "documents": [],
-    "document_chunks": [],
+    "documents": [
+        {
+            "workspace_id": "fb_6a8c1e94988e1",
+            "file_name": "SIA 2101 - Lecture 1 - Introduction to the Research Process.ppt.pdf",
+            "file_path": "\/tmp\/upload_6a8c1ed8dcee5.pdf",
+            "file_size": 234856,
+            "file_type": "application\/pdf",
+            "status": "ready",
+            "id": "fb_6a8c1ed8dcf33",
+            "created_at": "2026-08-24 10:37:12"
+        }
+    ],
+    "document_chunks": [
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 0,
+            "page_number": 1,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 27432.0 73787.0 m 338328.0 73787.0 l 338328.0 106553.0 l 27432.0 106553.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 72.0 193.66667 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 308.82422 12.880001 Tm 0 0 Td [ ( 6 , $) 37.0 ( ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 520.5117 12.880001 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 146.64844 70.479996 Tm 0 0 Td ( 5 \\( 6 \\( $ 5 & + 0 \\( 7 + 2 ' 6) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 669.35156 70.479996 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 27368.48 128524.0 m 338264.47 128524.0 l 338264.47 144907.0 l 27368.48 144907.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 71.83328 337.33334 cm q 0 0 0 rg BT 0 Tr \/Font2 32.0 Tf 1.0 0 0 -1.0 42.578125 31.320002 Tm 0 0 Td ( \/ H F W X U H , Q W U R G X F W L R Q W R W K H 5 H V H D U F K 3 U R F H V V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 773.4219 31.320002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 54864.0 155448.0 m 310896.0 155448.0 l 310896.0 225552.0 l 54864.0 225552.0 l h f* Q Q Q Q Q",
+            "id": "fb_6a8c1ed91d0bb",
+            "created_at": "2026-08-24 10:37:13"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 1,
+            "page_number": 2,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 6096.0 m 344424.0 6096.0 l 344424.0 51816.0 l 21336.0 51816.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 194.125 77.28 Tm 0 0 Td [ ( & R X U V H ) 37.0 ( $ V V H V V P H Q W) ] TJ ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 653.875 77.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 48768.0 m 344424.0 48768.0 l 344424.0 231648.0 l 21336.0 231648.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 128.0 cm q 0 0 0 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 57.0 39.839996 Tm 0 0 Td ( $ V V L J Q P H Q W V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 303.825 39.839996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 57.0 92.10666 Tm 0 0 Td ( 7 K H U H D U H D V V L J Q P H Q W V G H V L J Q H G W R K H O S ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 57.0 136.90665 Tm 0 0 Td ( U H L Q I R U F H W K H P D W H U L D O W K D W K D V E H H Q F R Y H U H G L Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 57.0 181.70663 Tm 0 0 Td ( W K H O H F W X U H V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 260.3363 181.70663 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 57.0 233.97328 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 57.0 286.23993 Tm",
+            "id": "fb_6a8c1ed96e054",
+            "created_at": "2026-08-24 10:37:13"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 2,
+            "page_number": 2,
+            "content": "-1.0 260.3363 181.70663 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 57.0 233.97328 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 57.0 286.23993 Tm 0 0 Td ( \\( [ D P V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 189.79921 286.23993 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 57.0 338.5066 Tm 0 0 Td ( 7 K H U H Z L O O E H D Q H [ D P ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 442.89423 338.5066 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ed999804",
+            "created_at": "2026-08-24 10:37:13"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 3,
+            "page_number": 3,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 9144.0 m 344424.0 9144.0 l 344424.0 54864.0 l 21336.0 54864.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 24.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 230.59375 77.28 Tm 0 0 Td ( & R X U V H 0 D W H U L D O V) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 617.40625 77.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 48768.0 m 344424.0 48768.0 l 344424.0 231648.0 l 21336.0 231648.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 128.0 cm q 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 32.16 Tm 0 0 Td ( 6 X J J H V W H G E R R N V I R U U H I H U H Q F H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 466.21918 32.16 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 73.22667 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 114.293335 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 114.293335 Tm 0 0 Td ( 2 D W H V - % 5 H V H D U F K L Q J , Q I R U P D W L R Q 6 \\\\ V W H P V D Q G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 149.49333 Tm 0 0 Td ( & R P S X W L Q J 6 $ * \\( 3 X E O L F D W L R Q V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 471.05945 149.49333 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ed9beca8",
+            "created_at": "2026-08-24 10:37:13"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 4,
+            "page_number": 3,
+            "content": "0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 471.05945 149.49333 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ed9e38e7",
+            "created_at": "2026-08-24 10:37:13"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 5,
+            "page_number": 4,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 9144.0 m 344424.0 9144.0 l 344424.0 54864.0 l 21336.0 54864.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 24.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 215.98047 77.28 Tm 0 0 Td ( 0 R G X O H 2 X W F R P H V) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 632.01953 77.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 20828.0 55118.0 m 343916.0 55118.0 l 343916.0 237998.0 l 20828.0 237998.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 54.666668 144.66667 cm q 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 32.16 Tm 0 0 Td [ ( 7 K L V ) -213.0 ( F R X U V H ) -213.0 ( Z L O O ) -213.0 ( S U R Y L G H ) -213.0 ( D Q ) -213.0 ( R S S R U W X Q L W \\\\ ) -213.0 ( I R U ) -213.0 ( S D U W L F L S D Q W V ) -213.0 ( W R ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 67.36 Tm 0 0 Td [ ( H V W D E O L V K ) -561.0 ( R U ) -561.0 ( D G Y D Q F H ) -561.0 ( W K H L U ) -561.0 ( X Q G H U V W D Q G L Q J ) -561.0 ( R I ) -561.0 ( U H V H D U F K ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 102.56 Tm 0 0 Td [ ( W K U R X J K ) -311.0 ( F U L W L F D O ) -311.0 ( H [ S O R U D W L R Q ) -311.0 ( R I ) -311.0 ( U H V H D U F K ) -311.0 ( O D Q J X D J H ) -311.0 ( H W K L F V ) ] TJ",
+            "id": "fb_6a8c1eda22dd1",
+            "created_at": "2026-08-24 10:37:14"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 6,
+            "page_number": 4,
+            "content": "H [ S O R U D W L R Q ) -311.0 ( R I ) -311.0 ( U H V H D U F K ) -311.0 ( O D Q J X D J H ) -311.0 ( H W K L F V ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 137.76 Tm 0 0 Td ( D Q G D S S U R D F K H V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 283.64865 137.76 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 178.82666 Tm 0 0 Td [ ( 7 K H ) -283.0 ( F R X U V H ) -283.0 ( L Q W U R G X F H V ) -283.0 ( W K H ) -283.0 ( O D Q J X D J H ) -283.0 ( R I ) -283.0 ( U H V H D U F K ) -283.0 ( H W K L F D O ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 214.02666 Tm 0 0 Td [ ( S U L Q F L S O H V ) -32.0 ( D Q G ) -32.0 ( F K D O O H Q J H V ) -32.0 ( D Q G ) -32.0 ( W K H ) -32.0 ( H O H P H Q W V ) -32.0 ( R I ) -32.0 ( W K H ) -32.0 ( U H V H D U F K ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 249.22665 Tm 0 0 Td [ ( S U R F H V V ) -98.0 ( Z L W K L Q ) -98.0 ( T X D Q W L W D W L Y H ) -98.0 ( T X D O L W D W L Y H ) -98.0 ( D Q G ) -98.0 ( P L [ H G ) -98.0 ( P H W K R G V ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 284.42667 Tm 0 0 Td ( D S S U R D F K H V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 226.56761 284.42667 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 325.49335 Tm 0 0 Td [ ( 3 D U W L F L S D Q W V ) -432.0 ( Z L O O ) -432.0",
+            "id": "fb_6a8c1eda4a00e",
+            "created_at": "2026-08-24 10:37:14"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 7,
+            "page_number": 4,
+            "content": "Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 325.49335 Tm 0 0 Td [ ( 3 D U W L F L S D Q W V ) -432.0 ( Z L O O ) -432.0 ( X V H ) -432.0 ( W K H V H ) -432.0 ( W K H R U H W L F D O ) -432.0 ( X Q G H U S L Q Q L Q J V ) -432.0 ( W R ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 360.69333 Tm 0 0 Td [ ( E H J L Q ) -165.0 ( W R ) -165.0 ( F U L W L F D O O \\\\ ) -165.0 ( U H Y L H Z ) -165.0 ( O L W H U D W X U H ) -165.0 ( U H O H Y D Q W ) -165.0 ( W R ) -165.0 ( W K H L U ) -165.0 ( I L H O G ) -165.0 ( R U ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 395.89334 Tm 0 0 Td [ ( L Q W H U H V W V ) -60.0 ( D Q G ) -60.0 ( G H W H U P L Q H ) -60.0 ( K R Z ) -60.0 ( U H V H D U F K ) -60.0 ( I L Q G L Q J V ) -60.0 ( D U H ) -60.0 ( X V H I X O ) -60.0 ( L Q ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 431.09335 Tm 0 0 Td [ ( I R U P L Q J ) -136.0 ( W K H L U ) -136.0 ( X Q G H U V W D Q G L Q J ) -136.0 ( R I ) -136.0 ( W K H L U ) -136.0 ( Z R U N ) -136.0 ( V R F L D O ) -136.0 ( O R F D O ) -136.0 ( D Q G ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 466.29337 Tm 0 0 Td ( J O R E D O H Q Y L U R Q P H Q W ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 312.96246 466.29337 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eda7ccfe",
+            "created_at": "2026-08-24 10:37:14"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 8,
+            "page_number": 4,
+            "content": "ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 312.96246 466.29337 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1edabec55",
+            "created_at": "2026-08-24 10:37:14"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 9,
+            "page_number": 5,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 -9715.48 m 344424.0 -9715.48 l 344424.0 36004.52 l 21336.0 36004.52 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 -25.499947 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 251.98047 77.28 Tm 0 0 Td ( & R X U V H 2 X W O L Q H) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 596.01953 77.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 36004.48 m 344424.0 36004.48 l 344424.0 218884.48 l 21336.0 218884.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 94.49995 cm q 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 32.16 Tm 0 0 Td ( 7 K H P R G X O H F R Y H U V D Y D U L H W \\\\ R I W R S L F V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 550.9099 32.16 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 73.22667 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 73.22667 Tm 0 0 Td ( , Q W U R G X F W L R Q W R W K H 5 H V H D U F K 3 U R F H V V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 539.5395 73.22667 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 114.293335 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 114.293335 Tm 0 0 Td ( 7 K H R U \\\\ D Q G 5 H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 339.02554 114.293335 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 155.36 Tm 0",
+            "id": "fb_6a8c1edaf1e31",
+            "created_at": "2026-08-24 10:37:14"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 10,
+            "page_number": 5,
+            "content": "H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 339.02554 114.293335 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 155.36 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 155.36 Tm 0 0 Td ( 3 U H O L P L Q D U \\\\ , Q I R U P D W L R Q * D W K H U L Q J D Q G 3 U R E O H P ' H I L Q L W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 800.3279 155.36 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 196.42667 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 196.42667 Tm 0 0 Td ( \/ L W H U D W X U H 5 H Y L H Z V D Q G ' D W D % D V H 6 H D U F K H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 634.097 196.42667 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 237.49333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 237.49333 Tm 0 0 Td [ ( ' H Y H O R S L Q J ) 18.0 ( 7 K H R U H W L F D O \\) U D P H Z R U N) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 511.2423 237.49333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 278.56 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 278.56 Tm 0 0 Td [ ( 7) 55.0 ( \\\\ S H V R I 5 H V H D U F K) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 301.5202 278.56 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 319.62665 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 319.62665 Tm 0 0 Td [ ( 7)",
+            "id": "fb_6a8c1edb48337",
+            "created_at": "2026-08-24 10:37:15"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 11,
+            "page_number": 5,
+            "content": "() Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 319.62665 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 319.62665 Tm 0 0 Td [ ( 7) 55.0 ( \\\\ S H V R I 5 H V H D U F K) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 301.5202 319.62665 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 360.6933 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 360.6933 Tm 0 0 Td ( 0 H W K R G V R I ' D W D & R O O H F W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 409.12387 360.6933 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 401.75995 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 401.75995 Tm 0 0 Td ( 6 D P S O L Q J D Q G 3 R S X O D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 383.10373 401.75995 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 442.8266 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 442.8266 Tm 0 0 Td ( 5 H V H D U F K \\( W K L F V D Q G , Q W H J U L W \\\\) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 440.08447 442.8266 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 483.89325 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 483.89325 Tm 0 0 Td [ ( 5 H V H D U F K ) 55.0 ( $ Q D O \\\\ V L V) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 298.25513 483.89325 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 524.9599 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0",
+            "id": "fb_6a8c1edb6a698",
+            "created_at": "2026-08-24 10:37:15"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 12,
+            "page_number": 5,
+            "content": "1.0 0 0 -1.0 298.25513 483.89325 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 46.732285 524.9599 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 57.0 524.9599 Tm 0 0 Td [ ( 5 H V H D U F K 3 D S H U :) 18.0 ( U L W L Q J) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 367.79507 524.9599 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1edb9e08e",
+            "created_at": "2026-08-24 10:37:15"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 13,
+            "page_number": 6,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 9144.0 m 344424.0 9144.0 l 344424.0 54864.0 l 21336.0 54864.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 24.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 203.89844 77.28 Tm 0 0 Td ( 6 H V V L R Q 2 E M H F W L Y H V) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 644.10156 77.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 68008.48 m 350520.0 68008.48 l 350520.0 250888.48 l 18288.0 250888.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 178.49995 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 39.839996 Tm 0 0 Td ( . Q R Z W K H L P S R U W D Q F H D Q G V F R S H R I U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 775.39575 39.839996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 92.10666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 92.10666 Tm 0 0 Td ( ' H V F U L E H Z K D W U H V H D U F K L V D Q G K R Z L W L V G H I L Q H G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 825.1362 92.10666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 144.37332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 144.37332 Tm 0 0 Td [ ( ' L I) 18.0 ( I H U H Q W L D W H E H W Z H H",
+            "id": "fb_6a8c1edbd88a4",
+            "created_at": "2026-08-24 10:37:15"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 14,
+            "page_number": 6,
+            "content": "0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 144.37332 Tm 0 0 Td [ ( ' L I) 18.0 ( I H U H Q W L D W H E H W Z H H Q D S S O L H G D Q G E D V L F U H V H D U F K) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 853.6062 144.37332 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 196.63997 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 196.63997 Tm 0 0 Td ( . Q R Z W K H L P S R U W D Q F H R I U H V H D U F K W R D ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 241.43997 Tm 0 0 Td ( G H F L V L R Q P D N H U V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 316.75903 241.43997 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 293.70663 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 293.70663 Tm 0 0 Td ( . Q R Z Z K H Q V F L H Q W L I L F U H V H D U F K L V Q H H G H G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 719.3489 293.70663 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 345.9733 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 345.9733 Tm 0 0 Td ( ' H V F U L E H W K H H W K L F D O L V V X H V L Q Y R O Y H G L Q V F L H Q W L I L F ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 390.7733 Tm 0 0 Td ( U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 190.22977 390.7733 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0",
+            "id": "fb_6a8c1edc0be3c",
+            "created_at": "2026-08-24 10:37:16"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 15,
+            "page_number": 6,
+            "content": "Tm 0 0 Td ( U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 190.22977 390.7733 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 443.03995 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 495.3066 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1edc407d2",
+            "created_at": "2026-08-24 10:37:16"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 16,
+            "page_number": 7,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 6096.0 m 344424.0 6096.0 l 344424.0 39624.0 l 15240.0 39624.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 234.60938 61.28 Tm 0 0 Td ( : K D W L V 6 F L H Q F H \") Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 629.3906 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 350520.0 50609.48 m 350520.0 231647.95 l 21336.0 231647.95 l 21336.0 50609.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 0 1.0 -1.0 0 920.0 132.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 39.839996 Tm 0 0 Td ( 6 F L H Q F H L V W K H X V H R I ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 84.63999 Tm 0 0 Td ( F R Q F H S W V D E V W U D F W L R Q V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 129.43999 Tm 0 0 Td ( W R G H V F U L E H D J H Q H U D O L ] H G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 174.23999 Tm 0 0 Td ( U H D O L W \\\\) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 144.57208 174.23999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 226.50664 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 278.77332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 278.77332 Tm 0 0 Td ( & R Q F H S W V",
+            "id": "fb_6a8c1edc647bf",
+            "created_at": "2026-08-24 10:37:16"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 17,
+            "page_number": 7,
+            "content": "rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 278.77332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 278.77332 Tm 0 0 Td ( & R Q F H S W V D U H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 323.5733 Tm 0 0 Td ( D E V W U D F W L R Q V & R Q F H S W V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 368.3733 Tm 0 0 Td ( D U H J H Q H U D O L ] H G I R U P V R I ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 413.17328 Tm 0 0 Td ( U H D O Z R U O G H [ D P S O H V W K D W ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 457.97327 Tm 0 0 Td ( U H S U H V H Q W V R P H W K L Q J W K D W ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 502.77325 Tm 0 0 Td ( Z H P X V W F O H D U O \\\\ G H I L Q H L Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 547.57324 Tm 0 0 Td ( R U G H U W R R E V H U Y H R U ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 592.3733 Tm 0 0 Td ( P H D V X U H W K H P) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 283.58655 592.3733 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 644.64 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1edc864d9",
+            "created_at": "2026-08-24 10:37:16"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 18,
+            "page_number": 8,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 6096.0 m 344424.0 6096.0 l 344424.0 39624.0 l 15240.0 39624.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 198.57422 61.28 Tm 0 0 Td ( \\( O H P H Q W V R I 6 F L H Q F H) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 665.4258 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 350520.0 50609.48 m 350520.0 231647.95 l 21336.0 231647.95 l 21336.0 50609.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 0 1.0 -1.0 0 920.0 132.83328 cm q 0 0 0 rg BT 0 Tr \/Font4 37.333332 Tf 1.0 0 0 -1.0 14.598169 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font4 37.333332 Tf 1.0 0 0 -1.0 45.0 39.839996 Tm 0 0 Td ( 5 H V H D U F K ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 215.12735 39.839996 Tm 0 0 Td ( W K H V H W R I ) Tj ET 0 0 0 rg BT 0 Tr \/Font4 37.333332 Tf 1.0 0 0 -1.0 45.0 84.63999 Tm 0 0 Td ( S U R F H G X U H V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 242.12099 84.63999 Tm 0 0 Td ( R Q H X V H V W R ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 129.43999 Tm 0 0 Td ( J D W K H U L Q I R U P D W L R Q W R ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 174.23999 Tm 0 0 Td ( D Q V Z H U D ) Tj ET 0 0 0 rg BT 0 Tr \/Font4 37.333332 Tf 1.0 0 0 -1.0 206.83424 174.23999 Tm 0 0 Td ( T X H V W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 347.96304 174.23999 Tm 0 0 Td ()",
+            "id": "fb_6a8c1edcb7b6a",
+            "created_at": "2026-08-24 10:37:16"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 19,
+            "page_number": 8,
+            "content": "0 rg BT 0 Tr \/Font4 37.333332 Tf 1.0 0 0 -1.0 206.83424 174.23999 Tm 0 0 Td ( T X H V W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 347.96304 174.23999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 226.50664 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font4 37.333332 Tf 1.0 0 0 -1.0 14.598169 278.77332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font4 37.333332 Tf 1.0 0 0 -1.0 45.0 278.77332 Tm 0 0 Td ( 3 U R F H G X U H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 235.88747 278.77332 Tm 0 0 Td ( P D \\\\ L Q F O X G H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 323.5733 Tm 0 0 Td ( V X U Y H \\\\ V D Q G H [ S H U L P H Q W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 459.94745 323.5733 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 375.83997 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font4 37.333332 Tf 1.0 0 0 -1.0 14.598169 428.10663 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font4 37.333332 Tf 1.0 0 0 -1.0 45.0 428.10663 Tm 0 0 Td ( 4 X H V W L R Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 204.77464 428.10663 Tm 0 0 Td ( W K H T X H V W L R Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 472.90662 Tm 0 0 Td ( D V V R F L D W H G Z L W K W K H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 517.7066 Tm 0 0 Td ( V F L H Q W L I L F P H W K R G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 323.0108 517.7066 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1edcea0ab",
+            "created_at": "2026-08-24 10:37:16"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 20,
+            "page_number": 8,
+            "content": "Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1edd3cce4",
+            "created_at": "2026-08-24 10:37:17"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 21,
+            "page_number": 9,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 6096.0 m 344424.0 6096.0 l 344424.0 39624.0 l 15240.0 39624.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 229.2539 61.28 Tm 0 0 Td ( 5 H V H D U F K ' H I L Q H G) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 634.7461 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 50609.48 m 350520.0 50609.48 l 350520.0 231647.95 l 21336.0 231647.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 132.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 45.333332 Tf 1.0 0 0 -1.0 15.797388 47.519997 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 45.333332 Tf 1.0 0 0 -1.0 45.0 47.519997 Tm 0 0 Td ( 5 H V H D U F K L V D Q R U J D Q L ] H G D Q G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 45.333332 Tf 1.0 0 0 -1.0 45.0 101.91999 Tm 0 0 Td ( V \\\\ V W H P D W L F Z D \\\\ W R I L Q G D Q V Z H U V W R ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 45.333332 Tf 1.0 0 0 -1.0 45.0 156.31998 Tm 0 0 Td ( T X H V W L R Q V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 239.03896 156.31998 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 45.333332 Tf 1.0 0 0 -1.0 31.666666 219.78665 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 45.333332 Tf 1.0 0 0 -1.0 15.797388 283.25333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 45.333332 Tf 1.0 0 0 -1.0 45.0 283.25333 Tm 0 0 Td ( 5 H V H D U F K L V D F U H D W L Y H S U R F H V V , W L V D ) Tj ET 0 0",
+            "id": "fb_6a8c1edd62a6c",
+            "created_at": "2026-08-24 10:37:17"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 22,
+            "page_number": 9,
+            "content": "\/Font3 45.333332 Tf 1.0 0 0 -1.0 45.0 283.25333 Tm 0 0 Td ( 5 H V H D U F K L V D F U H D W L Y H S U R F H V V , W L V D ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 45.333332 Tf 1.0 0 0 -1.0 45.0 337.65332 Tm 0 0 Td ( V F K R O D U O \\\\ H [ H U F L V H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 417.8283 337.65332 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1edda1f21",
+            "created_at": "2026-08-24 10:37:17"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 23,
+            "page_number": 10,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 40894.0 10985.48 m 318262.0 10985.48 l 318262.0 57911.96 l 40894.0 57911.96 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 107.333336 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 161.2539 78.863304 Tm 0 0 Td ( 5 H V H D U F K ' H I L Q H G) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 566.7461 78.863304 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 73152.0 m 353568.0 73152.0 l 353568.0 235902.48 l 18288.0 235902.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 192.0 cm q 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 42.399998 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 65.0 42.399998 Tm 0 0 Td ( , Q W H O O H F W X D O D S S O L F D W L R Q R I V F L H Q W L I L F ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 65.0 90.399994 Tm 0 0 Td ( L Q Y H V W L J D W L R Q W R D P D W W H U) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 489.66797 90.399994 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 146.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 65.0 146.4 Tm 0 0 Td ( 8 V H G I R U G L V F R Y H U L Q J L Q W H U S U H W L Q J D Q G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 65.0 194.4 Tm 0 0 Td ( G H Y H O R S L Q J P H W K R G V D Q G V \\\\ V W H P V I R U",
+            "id": "fb_6a8c1eddcee34",
+            "created_at": "2026-08-24 10:37:17"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 24,
+            "page_number": 10,
+            "content": "0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 65.0 194.4 Tm 0 0 Td ( G H Y H O R S L Q J P H W K R G V D Q G V \\\\ V W H P V I R U W K H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 65.0 242.4 Tm 0 0 Td ( D G Y D Q F H P H Q W R I K X P D Q N Q R Z O H G J H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 696.52344 242.4 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ede26f35",
+            "created_at": "2026-08-24 10:37:18"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 25,
+            "page_number": 11,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 41719.48 10985.48 m 319087.47 10985.48 l 319087.47 54863.96 l 41719.48 54863.96 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 109.49995 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 39.90625 74.863304 Tm 0 0 Td ( ' H I L Q L Q J 6 F L H Q W L I L F 5 H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 688.09375 74.863304 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 70104.0 m 329184.0 70104.0 l 329184.0 214566.48 l 18288.0 214566.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 184.0 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 9.0 39.839996 Tm 0 0 Td ( $ Q ) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 65.028656 39.839996 Tm 0 0 Td ( R U J D Q L ] H G) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 241.31662 39.839996 Tm 0 0 Td ( ) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 262.05853 39.839996 Tm 0 0 Td ( V \\\\ V W H P D W L F) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 455.04208 39.839996 Tm 0 0 Td ( ) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 475.784 39.839996 Tm 0 0 Td ( G D W D E D V H G) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 672.85034 39.839996 Tm 0 0 Td ( ) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 9.0 84.63999 Tm 0 0 Td ( F U L W L F D O D Q G) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 206.08456 84.63999 Tm 0 0 Td ( ) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 216.45552 84.63999 Tm 0 0",
+            "id": "fb_6a8c1ede74dd8",
+            "created_at": "2026-08-24 10:37:18"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 26,
+            "page_number": 11,
+            "content": "D O D Q G) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 206.08456 84.63999 Tm 0 0 Td ( ) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 216.45552 84.63999 Tm 0 0 Td ( R E M H F W L Y H) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 378.27155 84.63999 Tm 0 0 Td ( ) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 399.01346 84.63999 Tm 0 0 Td ( V F L H Q W L I L F H Q T X L U \\\\) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 706.0228 84.63999 Tm 0 0 Td ( R U ) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font2 37.333332 Tf 1.0 0 0 -1.0 9.0 129.43999 Tm 0 0 Td ( L Q Y H V W L J D W L R Q) Tj ET 0 0.6901961 0.3137255 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 239.22057 129.43999 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 249.59152 129.43999 Tm 0 0 Td ( L Q W R D V S H F L I L F S U R E O H P ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 9.0 174.23999 Tm 0 0 Td ( X Q G H U W D N H Q Z L W K W K H S X U S R V H R I I L Q G L Q J D Q V Z H U V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 9.0 219.03998 Tm 0 0 Td ( D Q G V R O X W L R Q V W R L W ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 309.88525 219.03998 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eded8f5f",
+            "created_at": "2026-08-24 10:37:18"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 27,
+            "page_number": 12,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 6096.0 m 344424.0 6096.0 l 344424.0 39624.0 l 15240.0 39624.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 210.5625 61.28 Tm 0 0 Td ( 6 F L H Q W L I L F 5 H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 653.4375 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 64008.0 m 355727.0 64008.0 l 355727.0 245046.48 l 18288.0 245046.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 168.0 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 39.839996 Tm 0 0 Td ( 5 H V H D U F K F R Q G X F W H G Z L W K L Q W K H U X O H V R I V F L H Q F H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 825.1727 39.839996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 92.10666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 92.10666 Tm 0 0 Td ( % D V H G R Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 213.1042 92.10666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 138.18666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 138.18666 Tm 0 0 Td ( \/ R J L F) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 163.5 138.18666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 182.98665 Tm",
+            "id": "fb_6a8c1edf1bb54",
+            "created_at": "2026-08-24 10:37:19"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 28,
+            "page_number": 12,
+            "content": "0 Td ( \/ R J L F) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 163.5 138.18666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 182.98665 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 182.98665 Tm 0 0 Td ( 6 \\\\ V W H P D W L F H [ D P L Q D W L R Q R I H Y L G H Q F H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 597.4844 182.98665 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 233.9733 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 233.9733 Tm 0 0 Td ( , G H D O O \\\\ F D Q E H ) Tj ET 0 0.4392157 0.7529412 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 285.71912 233.9733 Tm 0 0 Td ( U H S O L F D W H G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 447.5716 233.9733 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 286.23993 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 286.23993 Tm 0 0 Td ( . Q R Z O H G J H L V ) Tj ET 0 0.4392157 0.7529412 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 277.40778 286.23993 Tm 0 0 Td ( F X P X O D W L Y H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 455.82825 286.23993 Tm 0 0 Td () Tj ET 0 0.4392157 0.7529412 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 338.5066 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1edf6a946",
+            "created_at": "2026-08-24 10:37:19"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 29,
+            "page_number": 13,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 0 2413.0 m 353568.0 2413.0 l 353568.0 45021.48 l 0 45021.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 0 6.3333335 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 101.21094 73.19664 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 101.21094 73.19664 Tm 0 0 Td ( , P S R U W D Q F H R I 6 F L H Q W L I L F 5 H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 874.78906 73.19664 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 12192.0 53657.48 m 353568.0 53657.48 l 353568.0 223710.48 l 12192.0 223710.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 32.0 140.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 9.0 39.839996 Tm 0 0 Td ( 5 H V H D U F K L V L P S R U W D Q W W R D Q \\\\ V F L H Q W L I L F R U E X V L Q H V V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.166615 84.63999 Tm 0 0 Td ( R U J D Q L ] D W L R Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 251.28127 84.63999 Tm 0 0 Td () Tj ET 0.1764706 0.1764706 0.5411765 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 14.038908 136.90665 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.166615 136.90665 Tm 0 0 Td [ ( 7) 110.0 ( R V W D \\\\ F R P S H W L W L Y H L Q W K H P D U N H W) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 570.7206 136.90665 Tm 0 0 Td () Tj ET 0.1764706 0.1764706 0.5411765 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 14.038908 189.1733",
+            "id": "fb_6a8c1edfb388b",
+            "created_at": "2026-08-24 10:37:19"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 30,
+            "page_number": 13,
+            "content": "K H P D U N H W) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 570.7206 136.90665 Tm 0 0 Td () Tj ET 0.1764706 0.1764706 0.5411765 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 14.038908 189.1733 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.166615 189.1733 Tm 0 0 Td [ ( 7) 110.0 ( R D F F X U D W H O \\\\ L G H Q W L I \\\\ R U X Q G H U V W D Q G L W V X V W R P H U V) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 828.026 189.1733 Tm 0 0 Td () Tj ET 0.1764706 0.1764706 0.5411765 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 14.038908 241.43996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.166615 241.43996 Tm 0 0 Td [ ( 7) 110.0 ( R V F U X W L Q L V H L W V U L Y D O V L Q W K H L Q G X V W U \\\\) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 622.5571 241.43996 Tm 0 0 Td () Tj ET 0.1764706 0.1764706 0.5411765 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 14.038908 293.70663 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.166615 293.70663 Tm 0 0 Td [ ( 7) 110.0 ( R D Q D O \\\\ ] H D Q G H P X O D W H N H \\\\ V W U D W H J L H V) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 662.109 293.70663 Tm 0 0 Td () Tj ET 0.1764706 0.1764706 0.5411765 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 14.038908 345.9733 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.166615 345.9733 Tm 0 0 Td [ ( 7) 110.0 ( R N H H S D E U H D V W R Q D O O D V S H F W V R I W K H V F L H Q W L I L F) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 788.6748 345.9733 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 25.800001 398.23996 Tm 0 0 Td ()",
+            "id": "fb_6a8c1ee00f672",
+            "created_at": "2026-08-24 10:37:20"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 31,
+            "page_number": 13,
+            "content": "I L F) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 788.6748 345.9733 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 25.800001 398.23996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 9.0 450.50662 Tm 0 0 Td ( . Q R Z O H G J H R E W D L Q H G I U R P V R X Q G U H V H D U F K L V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.166615 495.3066 Tm 0 0 Td ( W U D Q V I R U P H G L Q W R S U D F W L F H O H D G L Q J W R S U R I H V V L R Q D O ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.166615 540.10657 Tm 0 0 Td ( S U D F W L F H W K D W L V H Y L G H Q F H E D V H G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 552.13007 540.10657 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 592.3733 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee077009",
+            "created_at": "2026-08-24 10:37:20"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 32,
+            "page_number": 14,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 30226.0 10985.48 m 316738.0 10985.48 l 316738.0 48767.96 l 30226.0 48767.96 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 79.333336 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 169.23438 66.863304 Tm 0 0 Td [ ( 9) 55.0 ( D O X H R I 5 H V H D U F K ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 596.10156 66.863304 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 56515.0 m 353568.0 56515.0 l 353568.0 234696.0 l 15240.0 234696.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 148.33333 cm q 0 0 0 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 32.872295 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 74.666664 39.839996 Tm 0 0 Td [ ( 7) 110.0 ( R P D N H U L J K W G H F L V L R Q V L Q W L P H O \\\\ P D Q Q H U) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 748.9239 39.839996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 44.63339 92.10666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 32.872295 144.37332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 74.666664 144.37332 Tm 0 0 Td [ ( :) 18.0 ( H O O L Q I R U P H G D Q G X S W R G D W H L Q W K H L U R Z Q D U H D ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 74.666664 189.17331 Tm 0 0 Td ( R I V S H F L D O L ] D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 340.2651 189.17331 Tm 0 0",
+            "id": "fb_6a8c1ee0b8801",
+            "created_at": "2026-08-24 10:37:20"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 33,
+            "page_number": 14,
+            "content": "37.333332 Tf 1.0 0 0 -1.0 74.666664 189.17331 Tm 0 0 Td ( R I V S H F L D O L ] D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 340.2651 189.17331 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 44.63339 241.43996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 32.872295 293.70663 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 74.666664 293.70663 Tm 0 0 Td ( 5 H F H Q W G H Y H O R S P H Q W V L Q S D U W L F X O D U L Q G X V W U L H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 809.1634 293.70663 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 44.63339 345.9733 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 33.600002 Tf 1.0 0 0 -1.0 32.872295 398.23996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 74.666664 398.23996 Tm 0 0 Td ( 8 Q G H U V W D Q G S U H G L F W D Q G F R Q W U R O W K H H Q Y L U R Q P H Q W ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 74.666664 443.03995 Tm 0 0 Td ( R I W K H R U J D Q L ] D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 381.80362 443.03995 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee0da772",
+            "created_at": "2026-08-24 10:37:20"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 34,
+            "page_number": 15,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 6096.0 m 344424.0 6096.0 l 344424.0 39624.0 l 15240.0 39624.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 178.60547 61.28 Tm 0 0 Td ( : K \\\\ 6 W X G \\\\ 5 H V H D U F K \" ) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 698.73047 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 47879.0 m 355727.0 47879.0 l 355727.0 245046.48 l 18288.0 245046.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 125.666664 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 39.839996 Tm 0 0 Td ( 8 Q G H U V W D Q G L Q J U H V H D U F K U H S R U W V H W F Z K L F K \\\\ R X ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 84.63999 Tm 0 0 Td ( U H D G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 153.0 84.63999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 153.0 84.63999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 136.90665 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 136.90665 Tm 0 0 Td ( & R Q G X F W L Q J D F D G H P L F U H V H D U F K S U R M H F W V H J D ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 181.70663 Tm 0 0 Td ( W K H V L V) Tj ET 0 0 0 rg BT 0",
+            "id": "fb_6a8c1ee10b8eb",
+            "created_at": "2026-08-24 10:37:21"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 35,
+            "page_number": 15,
+            "content": "K S U R M H F W V H J D ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 181.70663 Tm 0 0 Td ( W K H V L V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 142.51247 181.70663 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 233.97328 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 233.97328 Tm 0 0 Td ( 5 H V H D U F K L V D P D Q D J H P H Q W W R R O L Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 621.81824 233.97328 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 280.05328 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 280.05328 Tm 0 0 Td ( S R O L F \\\\ P D N L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 282.625 280.05328 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 324.85327 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 324.85327 Tm 0 0 Td ( S O D Q Q L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 208.0 324.85327 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 369.65326 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 369.65326 Tm 0 0 Td ( P D Q D J L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 227.54688 369.65326 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 414.45325 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 414.45325 Tm 0 0 Td ( H Y D O X D W L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 232.89062 414.45325 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 25.0 459.25323 Tm",
+            "id": "fb_6a8c1ee13d5ab",
+            "created_at": "2026-08-24 10:37:21"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 36,
+            "page_number": 15,
+            "content": "D O X D W L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 232.89062 414.45325 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 25.0 459.25323 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee166c98",
+            "created_at": "2026-08-24 10:37:21"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 37,
+            "page_number": 16,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 10985.48 m 347472.0 10985.48 l 347472.0 45021.48 l 18288.0 45021.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 195.9375 61.946667 Tm 0 0 Td ( : K R G R H V U H V H D U F K \" ) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 681.39844 61.946667 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18732.48 53657.48 m 347916.47 53657.48 l 347916.47 234695.95 l 18732.48 234695.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 49.166615 140.83328 cm q 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 14.200262 30.623999 Tm 0 0 Td ( ) Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 30.623999 Tm 0 0 Td ( $ F D G H P L F V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 214.49072 30.623999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 65.67467 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 65.67467 Tm 0 0 Td ( 3 D U W R I W K H M R E G H V F U L S W L R Q . Q R Z O H G J H I R U L W V R Z Q V D N H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 93.83466 Tm 0 0 Td ( V R P H H Q J D J H P H Q W Z L W K L Q G X V W U \\\\ S U R I H V V L R Q V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 659.19934 93.83466 Tm 0 0 Td () Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 14.200262 133.02399 Tm 0 0 Td ( ) Tj ET 0 0.4",
+            "id": "fb_6a8c1ee187fca",
+            "created_at": "2026-08-24 10:37:21"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 38,
+            "page_number": 16,
+            "content": "ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 659.19934 93.83466 Tm 0 0 Td () Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 14.200262 133.02399 Tm 0 0 Td ( ) Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 133.02399 Tm 0 0 Td ( 6 W X G H Q W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 181.79742 133.02399 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 168.07466 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 168.07466 Tm 0 0 Td [ ( & R X U V H Z R U N S U R M H F W V ) 18.0 ( 7 K H V H V) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 483.3737 168.07466 Tm 0 0 Td () Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 14.200262 207.26399 Tm 0 0 Td ( ) Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 207.26399 Tm 0 0 Td ( * R Y H U Q P H Q W D Q G F R P P H U F L D O R U J D Q L V D W L R Q V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 705.7026 207.26399 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 242.31467 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 242.31467 Tm 0 0 Td [ ( 7) 110.0 ( R L Q I R U P H Y D O X D W H H Y L G H Q F H E D V H G S R O L F \\\\ ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 646.16724 242.31467 Tm 0 0 Td () Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 14.200262 281.504 Tm 0 0 Td ( ) Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 281.504 Tm 0 0 Td ( 0 D Q D J H U V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 199.10863 281.504 Tm 0 0 Td () Tj ET 0 0 0 rg BT",
+            "id": "fb_6a8c1ee1a96bf",
+            "created_at": "2026-08-24 10:37:21"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 39,
+            "page_number": 16,
+            "content": "Tf 1.0 0 0 -1.0 45.0 281.504 Tm 0 0 Td ( 0 D Q D J H U V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 199.10863 281.504 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 316.5547 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 316.5547 Tm 0 0 Td [ ( 7) 110.0 ( R L Q I R U P S U D F W L F H P R Q L W R U S H U I R U P D Q F H D L G ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 344.71466 Tm 0 0 Td ( G H F L V L R Q P D N L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 298.91296 344.71466 Tm 0 0 Td () Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 14.200262 383.90396 Tm 0 0 Td ( ) Tj ET 0 0.4 0.4 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 383.90396 Tm 0 0 Td ( & R Q V X O W D Q W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 228.0114 383.90396 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 418.95465 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 418.95465 Tm 0 0 Td ( 8 Q G H U F R Q W U D F W W R J R Y W D Q G L Q G X V W U \\\\) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 543.4621 418.95465 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee1f0354",
+            "created_at": "2026-08-24 10:37:21"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 40,
+            "page_number": 17,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 7620.0 9144.0 m 358140.0 9144.0 l 358140.0 42672.0 l 7620.0 42672.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 20.0 24.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 10.5390625 61.28 Tm 0 0 Td ( : K H U H ' R 5 H V H D U F K , G H D V & R P H \\) U R P \") Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 909.46094 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 59372.48 m 350520.0 59372.48 l 350520.0 231647.95 l 21336.0 231647.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 155.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 42.399998 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 42.399998 Tm 0 0 Td ( 3 U R I H V V L R Q D O H [ S H U L H Q F H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 471.91406 42.399998 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 98.399994 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 98.399994 Tm 0 0 Td ( % X U Q L Q J T X H V W L R Q V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 365.21484 98.399994 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 154.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 154.4 Tm 0 0 Td ( \/ L W H U D W X U H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 213.98438 154.4 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0",
+            "id": "fb_6a8c1ee226f6e",
+            "created_at": "2026-08-24 10:37:22"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 41,
+            "page_number": 17,
+            "content": "0 0 Td ( \/ L W H U D W X U H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 213.98438 154.4 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 210.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 210.4 Tm 0 0 Td ( 3 U R I H V V L R Q D O P H H W L Q J V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 438.53516 210.4 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 266.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 266.4 Tm 0 0 Td ( ' L V F X V V L R Q V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 258.39844 266.4 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 29.0 322.4 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee24ffe9",
+            "created_at": "2026-08-24 10:37:22"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 42,
+            "page_number": 18,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 10985.48 m 347472.0 10985.48 l 347472.0 45021.48 l 18288.0 45021.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 303.9961 61.946667 Tm 0 0 Td ( : K R S D \\\\ V \" ) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 573.33984 61.946667 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18732.48 56515.0 m 347916.47 56515.0 l 347916.47 237553.48 l 18732.48 237553.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 49.166615 148.33333 cm q 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 42.399998 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 42.399998 Tm 0 0 Td ( 8 Q I X Q G H G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 218.47656 42.399998 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 98.399994 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 98.399994 Tm 0 0 Td ( 8 Q L Y H U V L W \\\\ L Q W H U Q D O I X Q G V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 471.85547 98.399994 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 154.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 154.4 Tm 0 0 Td ( * R Y H U Q P H Q W I X Q G H G U H V H D U F K F R X Q F L O V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 723.125 154.4 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 210.4",
+            "id": "fb_6a8c1ee277fc3",
+            "created_at": "2026-08-24 10:37:22"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 43,
+            "page_number": 18,
+            "content": "K F R X Q F L O V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 723.125 154.4 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 210.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 210.4 Tm 0 0 Td ( 3 U L Y D W H W U X V W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 278.39844 210.4 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 14.996094 266.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 45.0 266.4 Tm 0 0 Td ( , Q G X V W U \\\\ S X E O L F F R P P H U F L D O R U Q R Q S U R I L W) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 789.7461 266.4 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee2a4419",
+            "created_at": "2026-08-24 10:37:22"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 44,
+            "page_number": 19,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 43751.48 10985.48 m 321119.47 10985.48 l 321119.47 51815.96 l 43751.48 51815.96 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 114.83328 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 34.55078 70.863304 Tm 0 0 Td ( 6 F R S H R I 6 F L H Q W L I L F 5 H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 693.4492 70.863304 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 73152.0 m 353568.0 73152.0 l 353568.0 245046.48 l 18288.0 245046.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 192.0 cm q 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 37.28 Tm 0 0 Td ( 6 F L H Q W L I L F U H V H D U F K F R Y H U V D Z L G H U D Q J H R I S K H Q R P H Q D ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 852.76483 37.28 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 -1.9186707 85.81333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 85.81333 Tm 0 0 Td ( 3 U R E O H P V P D \\\\ R F F X U L Q D Q \\\\ D U H D V R I V F L H Q F H E X V L Q H V V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 835.35205 85.81333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 -1.9186707 134.34666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 134.34666 Tm 0 0 Td ( 1 R F O H D U G H P D U F D W L R Q R Q W K H",
+            "id": "fb_6a8c1ee2e3beb",
+            "created_at": "2026-08-24 10:37:22"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 45,
+            "page_number": 19,
+            "content": "0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 134.34666 Tm 0 0 Td ( 1 R F O H D U G H P D U F D W L R Q R Q W K H F O D V V L I L F D W L R Q R I S U R E O H P V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 175.94666 Tm 0 0 Td ( R Q W K H E D V L V R I D U H D V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 330.73798 175.94666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 -1.9186707 224.48 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 224.48 Tm 0 0 Td ( , Q W H J U D W L R Q R I S U R E O H P V U H O D W H G W R W Z R D Q G P R U H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 737.1875 224.48 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 745.3358 224.48 Tm 0 0 Td ( D U H D V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 832.0272 224.48 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 -1.9186707 273.0133 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 273.0133 Tm 0 0 Td ( \\( [ W H U Q D O H Q Y L U R Q P H Q W I D F L Q J W K H R U J D Q L V D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 694.8317 273.0133 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee344368",
+            "created_at": "2026-08-24 10:37:23"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 46,
+            "page_number": 20,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 34607.48 9144.0 m 321119.47 9144.0 l 321119.47 57912.0 l 34607.48 57912.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 90.83328 24.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 150.60156 52.48 Tm 0 0 Td ( \\) R U P V R I 5 H V H D U F K ) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 601.39844 52.48 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 53.21875 110.08 Tm 0 0 Td ( $ S S O L H G D Q G % D V L F 5 H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 698.78125 110.08 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 67056.0 m 344424.0 67056.0 l 344424.0 245046.48 l 15240.0 245046.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 176.0 cm q 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 -4.359375 42.399998 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 42.399998 Tm 0 0 Td ( % D V L F U H V H D U F K D O V R F D O O H G I X Q G D P H Q W D O R U ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 90.399994 Tm 0 0 Td ( S X U H U H V H D U F K ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 323.1172 90.399994 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 36.0 Tf 1.0 0 0 -1.0 14.396484 151.73332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 151.73332 Tm 0 0 Td ( 3 U L P D U \\\\ R E M H F W L Y H R I W K H D G Y D",
+            "id": "fb_6a8c1ee36ada1",
+            "created_at": "2026-08-24 10:37:23"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 47,
+            "page_number": 20,
+            "content": "( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 151.73332 Tm 0 0 Td ( 3 U L P D U \\\\ R E M H F W L Y H R I W K H D G Y D Q F H P H Q W R I ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 199.73332 Tm 0 0 Td ( N Q R Z O H G J H D Q G W K H R U H W L F D O X Q G H U V W D Q G L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 792.41406 199.73332 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 36.0 Tf 1.0 0 0 -1.0 14.396484 261.06665 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 261.06665 Tm 0 0 Td ( 0 D \\\\ E H X Q G H U W D N H Q Q R W W R V R O Y H D Q \\\\ V S H F L I L F ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 309.06665 Tm 0 0 Td ( S U R E O H P) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 207.51172 309.06665 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 36.0 Tf 1.0 0 0 -1.0 14.396484 370.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 370.4 Tm 0 0 Td ( , V R I W H Q W K H I R X Q G D W L R Q I R U I X U W K H U D S S O L H G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 418.4 Tm 0 0 Td ( U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 218.625 418.4 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee39c97f",
+            "created_at": "2026-08-24 10:37:23"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 48,
+            "page_number": 21,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 36004.48 9144.0 m 322516.47 9144.0 l 322516.47 57912.0 l 36004.48 57912.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 94.49995 24.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 53.21875 81.28 Tm 0 0 Td ( $ S S O L H G D Q G % D V L F 5 H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 698.78125 81.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 67056.0 m 347472.0 67056.0 l 347472.0 229806.48 l 18288.0 229806.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 176.0 cm q 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 -4.359375 42.399998 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 42.399998 Tm 0 0 Td ( $ S S O L H G U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 363.17578 42.399998 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 36.0 Tf 1.0 0 0 -1.0 14.396484 102.399994 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 102.399994 Tm 0 0 Td ( 8 V H N Q R Z O H G J H U H V H D U F K I L Q G L Q J V I R U ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 150.4 Tm 0 0 Td ( S U D F W L F D O F R Q F H U Q V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 385.36328 150.4 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 36.0 Tf 1.0 0 0 -1.0 14.396484 210.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 210.4 Tm 0 0 Td ( 6 R O",
+            "id": "fb_6a8c1ee3d8e6d",
+            "created_at": "2026-08-24 10:37:23"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 49,
+            "page_number": 21,
+            "content": "Tj ET 0 0 0 rg BT 0 Tr \/Font3 36.0 Tf 1.0 0 0 -1.0 14.396484 210.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 210.4 Tm 0 0 Td ( 6 R O Y H D F X U U H Q W S U R E O H P I D F H G E \\\\ W K H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 258.4 Tm 0 0 Td ( R U J D Q L ] D W L R Q L Q W K H Z R U N V H W W L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 614.4258 258.4 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 36.0 Tf 1.0 0 0 -1.0 14.396484 318.4 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 318.4 Tm 0 0 Td ( $ S S O L F D W L R Q R I N Q R Z Q W K H R U L H V W R W K H D F W X D O ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 40.0 Tf 1.0 0 0 -1.0 63.0 366.4 Tm 0 0 Td ( R S H U D W L R Q D O I L H O G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 345.42188 366.4 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee40b262",
+            "created_at": "2026-08-24 10:37:24"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 50,
+            "page_number": 22,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 10985.48 m 347472.0 10985.48 l 347472.0 47878.96 l 18288.0 47878.96 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 161.21484 65.69664 Tm 0 0 Td ( 7 K U H H W \\\\ S H V R I U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 702.78516 65.69664 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 50609.48 m 350520.0 50609.48 l 350520.0 231647.95 l 21336.0 231647.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 132.83328 cm q 0 0.4392157 0.7529412 rg BT 0 Tr \/Font2 42.666668 Tf 1.0 0 0 -1.0 15.399481 44.96 Tm 0 0 Td ( ) Tj ET 0 0.4392157 0.7529412 rg BT 0 Tr \/Font2 42.666668 Tf 1.0 0 0 -1.0 45.0 44.96 Tm 0 0 Td ( ' H V F U L S W L Y H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 274.9855 44.96 Tm 0 0 Td ( I L Q G L Q J R X W G H V F U L E L Q J Z K D W ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 45.0 96.159996 Tm 0 0 Td ( L V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 87.65625 96.159996 Tm 0 0 Td () Tj ET 0 0.4392157 0.7529412 rg BT 0 Tr \/Font2 42.666668 Tf 1.0 0 0 -1.0 15.399481 155.89333 Tm 0 0 Td ( ) Tj ET 0 0.4392157 0.7529412 rg BT 0 Tr \/Font2 42.666668 Tf 1.0 0 0 -1.0 45.0 155.89333 Tm 0 0 Td ( \\( [ S O D Q D W R U \\\\) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 289.16956 155.89333 Tm 0 0 Td ( H [ S O D L Q L Q J ) Tj ET 0 0 0 rg BT 0 Tr \/Font4 42.666668 Tf 1.0 0 0 -1.0 531.02716 155.89333 Tm 0 0 Td ( K R Z) Tj ET 0 0 0 rg BT",
+            "id": "fb_6a8c1ee440e27",
+            "created_at": "2026-08-24 10:37:24"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 51,
+            "page_number": 22,
+            "content": "155.89333 Tm 0 0 Td ( H [ S O D L Q L Q J ) Tj ET 0 0 0 rg BT 0 Tr \/Font4 42.666668 Tf 1.0 0 0 -1.0 531.02716 155.89333 Tm 0 0 Td ( K R Z) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 609.2789 155.89333 Tm 0 0 Td ( R U ) Tj ET 0 0 0 rg BT 0 Tr \/Font4 42.666668 Tf 1.0 0 0 -1.0 670.90967 155.89333 Tm 0 0 Td ( Z K \\\\) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 746.7661 155.89333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 758.6174 155.89333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 45.0 207.09332 Tm 0 0 Td ( W K L Q J V D U H D V W K H \\\\ D U H D Q G X V L Q J W K L V W R ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 45.0 258.29333 Tm 0 0 Td ( S U H G L F W ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 187.2361 258.29333 Tm 0 0 Td () Tj ET 0 0.4392157 0.7529412 rg BT 0 Tr \/Font2 42.666668 Tf 1.0 0 0 -1.0 15.399481 318.02664 Tm 0 0 Td ( ) Tj ET 0 0.4392157 0.7529412 rg BT 0 Tr \/Font2 42.666668 Tf 1.0 0 0 -1.0 45.0 318.02664 Tm 0 0 Td ( \\( Y D O X D W L Y H) Tj ET 0 0.4392157 0.7529412 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 256.0318 318.02664 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 267.88306 318.02664 Tm 0 0 Td ( H Y D O X D W L R Q R I S R O L F L H V D Q G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 45.0 369.22665 Tm 0 0 Td ( S U R J U D P P H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 284.42072 369.22665 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 42.666668 Tf 1.0 0 0 -1.0 30.333334 428.96 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee46f964",
+            "created_at": "2026-08-24 10:37:24"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 52,
+            "page_number": 22,
+            "content": "0 0 -1.0 30.333334 428.96 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee4a544e",
+            "created_at": "2026-08-24 10:37:24"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 53,
+            "page_number": 23,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 10985.48 m 347472.0 10985.48 l 347472.0 45021.48 l 18288.0 45021.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 195.85547 61.946667 Tm 0 0 Td ( ' H V F U L S W L Y H U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 668.14453 61.946667 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 50609.48 m 350520.0 50609.48 l 350520.0 231647.95 l 21336.0 231647.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 132.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 39.839996 Tm 0 0 Td ( % H F D X V H W K H V R F L D O Z R U O G L V F R Q V W D Q W O \\\\ F K D Q J L Q J ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 84.63999 Tm 0 0 Td ( G H V F U L S W L Y H U H V H D U F K L V F R Q W L Q X R X V O \\\\ Q H H G H G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 769.16223 84.63999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 130.71999 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 130.71999 Tm 0 0 Td ( \\( J 3 H U L R G L F G D W D R Q V S R U W S D U W L F L S D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 645.5469 130.71999 Tm 0 0 Td () Tj ET 0",
+            "id": "fb_6a8c1ee4d0e0f",
+            "created_at": "2026-08-24 10:37:24"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 54,
+            "page_number": 23,
+            "content": "G D W D R Q V S R U W S D U W L F L S D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 645.5469 130.71999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 181.70663 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 181.70663 Tm 0 0 Td ( ' H V F U L S W L Y H U H V H D U F K Q H H G H G I R U ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 584.4536 181.70663 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 227.78662 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 227.78662 Tm 0 0 Td ( P D U N H W S U R I L O H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 296.84375 227.78662 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 272.5866 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 272.5866 Tm 0 0 Td ( Q H H G V D V V H V V P H Q W H W F ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 423.17188 272.5866 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 25.0 317.3866 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee5041d7",
+            "created_at": "2026-08-24 10:37:25"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 55,
+            "page_number": 24,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 6096.0 m 344424.0 6096.0 l 344424.0 39624.0 l 15240.0 39624.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 187.875 61.28 Tm 0 0 Td ( \\( [ S O D Q D W R U \\\\ U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 676.125 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 50609.48 m 350520.0 50609.48 l 350520.0 231647.95 l 21336.0 231647.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 132.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 39.839996 Tm 0 0 Td ( , Q Y R O Y H V Z K \\\\ D Q G K R Z \" ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 451.6908 39.839996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 92.10666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 92.10666 Tm 0 0 Td [ ( & D X V D O L W \\\\ ) 55.0 ( $) 55.0 ( L V F D X V H G E \\\\ %) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 493.17407 92.10666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 144.37332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 144.37332 Tm 0 0 Td [ ( 3 U H G L F W L R Q D F K D Q J H L Q ) 55.0 ( $) 55.0 ( Z L O O U H V X O W L Q D F K D Q J H ) ]",
+            "id": "fb_6a8c1ee52d0ae",
+            "created_at": "2026-08-24 10:37:25"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 56,
+            "page_number": 24,
+            "content": "0 Td [ ( 3 U H G L F W L R Q D F K D Q J H L Q ) 55.0 ( $) 55.0 ( Z L O O U H V X O W L Q D F K D Q J H ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 189.17331 Tm 0 0 Td ( L Q %) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 109.32178 189.17331 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 241.43996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 241.43996 Tm 0 0 Td [ ( % L R O R J L F D O D Q G V R F L D O V F L H Q F H ) 55.0 ( $) 55.0 ( F D X V H V % W R D ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 286.23996 Tm 0 0 Td ( S U H G L F W D E O H H [ W H Q W) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 339.66992 286.23996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 338.50662 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee551c6f",
+            "created_at": "2026-08-24 10:37:25"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 57,
+            "page_number": 25,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 10985.48 m 347472.0 10985.48 l 347472.0 47878.96 l 18288.0 47878.96 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 206.51953 65.69664 Tm 0 0 Td ( \\( Y D O X D W L Y H U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 657.48047 65.69664 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 50609.48 m 350520.0 50609.48 l 350520.0 231647.95 l 21336.0 231647.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 132.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 39.839996 Tm 0 0 Td [ ( 7) 110.0 ( R Z K D W H [ W H Q W K D V D S U R J U D P P H D F K L H Y H G L W V ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 84.63999 Tm 0 0 Td ( D L P V \") Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 144.57207 84.63999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 27.666666 136.90665 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee57e4a9",
+            "created_at": "2026-08-24 10:37:25"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 58,
+            "page_number": 26,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 44196.0 19050.0 m 321564.0 19050.0 l 321564.0 46799.48 l 44196.0 46799.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 116.0 50.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 45.191406 53.69664 Tm 0 0 Td ( * H Q H U L F 6 W D J H V R I 5 H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 682.8086 53.69664 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 67056.0 m 347472.0 67056.0 l 347472.0 223710.48 l 18288.0 223710.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 176.0 cm q 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 37.28 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 37.28 Tm 0 0 Td ( \\) L U V W V W D J H 3 U R E O H P L G H Q W L I L F D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 567.6977 37.28 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 106.61333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 106.61333 Tm 0 0 Td ( 6 H F R Q G V W D J H * D W K H U W K H U H O H Y D Q W L Q I R U P D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 764.28046 106.61333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 175.94666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 175.94666 Tm 0 0 Td ( 7 K L U G V W D J H & U L W L F D O O \\\\",
+            "id": "fb_6a8c1ee5a65c7",
+            "created_at": "2026-08-24 10:37:25"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 59,
+            "page_number": 26,
+            "content": "175.94666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 175.94666 Tm 0 0 Td ( 7 K L U G V W D J H & U L W L F D O O \\\\ D Q D O \\\\ ] H W K H L Q I R U P D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 746.8339 175.94666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 245.27998 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 245.27998 Tm 0 0 Td ( \\) R X U W K V W D J H 3 U R Y L G H V R O X W L R Q D Q G F R P P X Q L F D W H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 307.68 Tm 0 0 Td ( U H V X O W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 157.40681 307.68 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee5dd106",
+            "created_at": "2026-08-24 10:37:25"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 60,
+            "page_number": 27,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 6096.0 m 344424.0 6096.0 l 344424.0 39624.0 l 15240.0 39624.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 179.97656 61.28 Tm 0 0 Td ( 3 U R E O H P , G H Q W L I L F D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 684.02344 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 73152.0 m 347472.0 73152.0 l 347472.0 245046.48 l 18288.0 245046.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 192.0 cm q 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 14.200262 37.28 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 37.28 Tm 0 0 Td ( ' H V L U H V W R I L Q G L Q I R U P D W L R Q Q H H G H G W R I X O I L O D Q H H G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 78.88 Tm 0 0 Td ( , Q W K L V F R Q W H [ W D U H V H D U F K L V Q H H G H G W R D G G U H V V D ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 120.479996 Tm 0 0 Td ( S U R E O H P , I W K H U H L V Q R S U R E O H P W K H Q W K H U H L V Q R Q H H G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 162.07999 Tm 0 0 Td ( I R U D U H V H D U F K ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 278.06665 162.07999 Tm 0 0 Td",
+            "id": "fb_6a8c1ee612044",
+            "created_at": "2026-08-24 10:37:26"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 61,
+            "page_number": 27,
+            "content": "Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 162.07999 Tm 0 0 Td ( I R U D U H V H D U F K ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 278.06665 162.07999 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee638979",
+            "created_at": "2026-08-24 10:37:26"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 62,
+            "page_number": 28,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 6096.0 m 347472.0 6096.0 l 347472.0 51816.0 l 18288.0 51816.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 44.0 Tf 1.0 0 0 -1.0 233.98926 75.84 Tm 0 0 Td ( * D W K H U , Q I R U P D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 630.01074 75.84 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 73152.0 m 347472.0 73152.0 l 347472.0 235902.48 l 18288.0 235902.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 192.0 cm q 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 37.28 Tm 0 0 Td ( 0 D M R U S D U W V R I U H V H D U F K P H W K R G R O R J \\\\ D U H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 642.7458 37.28 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -2.569437 85.81333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 85.81333 Tm 0 0 Td ( 5 H V H D U F K P H W K R G S U L P D U \\\\ V H F R Q G D U \\\\) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 622.8524 85.81333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -2.569437 134.34666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 134.34666 Tm 0 0 Td ( 0 H W K R G R I G D W D F R O O H F W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 430.31396 134.34666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3",
+            "id": "fb_6a8c1ee672122",
+            "created_at": "2026-08-24 10:37:26"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 63,
+            "page_number": 28,
+            "content": "G R I G D W D F R O O H F W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 430.31396 134.34666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -2.569437 182.87999 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 182.87999 Tm 0 0 Td ( 6 D P S O L Q J S O D Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 264.6306 182.87999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -2.569437 231.41331 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 231.41331 Tm 0 0 Td ( \\) L H O G Z R U N S O D Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 268.43805 231.41331 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -2.569437 279.94666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 279.94666 Tm 0 0 Td ( $ Q D O \\\\ V L V S O D Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 249.19774 279.94666 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee69c5c1",
+            "created_at": "2026-08-24 10:37:26"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 64,
+            "page_number": 29,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 6096.0 m 347472.0 6096.0 l 347472.0 51816.0 l 18288.0 51816.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 44.0 Tf 1.0 0 0 -1.0 262.0371 75.84 Tm 0 0 Td ( $ Q D O \\\\ V H 5 H V X O W V) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 601.9629 75.84 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 73152.0 m 347472.0 73152.0 l 347472.0 235902.48 l 18288.0 235902.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 192.0 cm q 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 14.200262 37.28 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 37.28 Tm 0 0 Td ( $ Q D O \\\\ V L V R I W K H G D W D P X V W E H G R Q H W R F R Q Y H U W W K H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 78.88 Tm 0 0 Td ( G D W D L Q W R L Q I R U P D W L R Q W K H Q I L Q D O O \\\\ N Q R Z O H G J H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 719.291 78.88 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 26.333334 127.41333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 14.200262 175.94667 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 175.94667 Tm 0 0 Td ( 7 K L V L V G R Q H W K U R X J K W K H D S S O L F D W L R Q R I T X D Q W L W D W L",
+            "id": "fb_6a8c1ee6f0582",
+            "created_at": "2026-08-24 10:37:26"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 65,
+            "page_number": 29,
+            "content": "45.0 175.94667 Tm 0 0 Td ( 7 K L V L V G R Q H W K U R X J K W K H D S S O L F D W L R Q R I T X D Q W L W D W L Y H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 45.0 217.54666 Tm 0 0 Td ( R U T X D O L W D W L Y H W H F K Q L T X H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 411.0567 217.54666 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee748496",
+            "created_at": "2026-08-24 10:37:27"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 66,
+            "page_number": 30,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 33083.48 7556.48 m 352043.97 7556.48 l 352043.97 58165.96 l 33083.48 58165.96 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 86.83328 19.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 40.0 Tf 1.0 0 0 -1.0 9.0 80.816635 Tm 0 0 Td ( 3 U H V H Q W D W L R Q 5 H S R U W D Q G ' H F L V L R Q P D N L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 815.8164 80.816635 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 70104.0 m 347472.0 70104.0 l 347472.0 226758.48 l 18288.0 226758.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 184.0 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 39.839996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 39.839996 Tm 0 0 Td [ ( $) 55.0 ( E X V L Q H V V U H V H D U F K V W D U W V Z L W K S U R E O H P ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 84.63999 Tm 0 0 Td ( L G H Q W L I L F D W L R Q D Q G H Q G V Z L W K D Q D F W L R Q D E O H I R U P D O ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 129.43999 Tm 0 0 Td ( U H S R U W ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 163.25438 129.43999 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 181.70665 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 181.70665 Tm 0 0 Td ( 7 K L V U H S R U W P X",
+            "id": "fb_6a8c1ee77e332",
+            "created_at": "2026-08-24 10:37:27"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 67,
+            "page_number": 30,
+            "content": "\/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 181.70665 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 181.70665 Tm 0 0 Td ( 7 K L V U H S R U W P X V W E H V K D U H G D Q G F R P P X Q L F D W H G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 226.50665 Tm 0 0 Td ( Z L W K R W K H U V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 235.86928 226.50665 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 278.77332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 278.77332 Tm 0 0 Td ( 7 K H U H V X O W V Z L O O W \\\\ S L F D O O \\\\ H Q G L Q W K H K D Q G V R I ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 323.5733 Tm 0 0 Td ( G H F L V L R Q P D N H U V Z K R Z L O O W K H Q W D N H D F W L R Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 742.114 323.5733 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee80b46e",
+            "created_at": "2026-08-24 10:37:28"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 68,
+            "page_number": 31,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 64008.0 m 365760.0 64008.0 l 365760.0 246888.0 l 0 246888.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 199383.92 238121.84 m 162489.17 245964.06 l 158502.05 227206.12 l 195396.8 219363.9 l h f* Q Q q 199383.92 238121.84 m 162489.17 245964.06 l 158502.05 227206.12 l 195396.8 219363.9 l h W* n q -36894.75 7842.221 3987.1226 18757.938 195396.8 219363.9 cm \/Image5 Do Q Q Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 6096.0 m 344424.0 6096.0 l 344424.0 39624.0 l 15240.0 39624.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 64.69922 61.28 Tm 0 0 Td [ ( 5 H V H D U F K 3 U R F H V V ) 37.0 ( $ Q 2 Y H U Y L H Z) ] TJ ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 799.3008 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q 137312.0 0 0 -82448.0 111176.0 197592.0 cm \/Image6 Do Q q q q \/Alpha0 gs \/Pattern cs \/Paint7 scn 112776.0 155448.0 m 112776.0 133564.27 142798.0 115824.0 179832.0 115824.0 c 216866.0 115824.0 246888.0 133564.27 246888.0 155448.0 c 246888.0 177331.73 216866.0 195072.0 179832.0 195072.0 c 142798.0 195072.0 112776.0 177331.73 112776.0 155448.0 c h f* Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 347.5492 334.4609 cm q 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 66.91521 57.859104 Tm 0 0 Td ( ' L D J U D P P D W L F ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 35.25515 80.2591 Tm 0 0 Td ( 5 H S U H V H Q W D W L R Q R I W K H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 48.240738 102.6591 Tm 0 0 Td ( 5 H V H D U F K 3 U R F H V V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 200.66084 102.6591 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q q q q \/Alpha1 gs 0 0 0",
+            "id": "fb_6a8c1ee85839d",
+            "created_at": "2026-08-24 10:37:28"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 69,
+            "page_number": 31,
+            "content": "F H V V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 200.66084 102.6591 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q q q q \/Alpha1 gs 0 0 0 rg 158438.56 71694.64 m 195333.31 63852.42 l 199320.44 82610.36 l 162425.69 90452.58 l h f* Q Q q 158438.56 71694.64 m 195333.31 63852.42 l 199320.44 82610.36 l 162425.69 90452.58 l h W* n q 36894.75 -7842.221 -3987.1226 -18757.938 162425.69 90452.58 cm \/Image5 Do Q Q Q q q q \/Alpha1 gs 0 0 0 rg 243403.53 82041.06 m 279661.38 92437.83 l 274375.47 110871.94 l 238117.64 100475.17 l h f* Q Q q 243403.53 82041.06 m 279661.38 92437.83 l 274375.47 110871.94 l 238117.64 100475.17 l h W* n q 36257.83 10396.766 5285.8975 -18434.115 238117.64 100475.17 cm \/Image5 Do Q Q Q q q q \/Alpha1 gs 0 0 0 rg 310075.56 130938.266 m 322355.66 166602.28 l 304223.44 172845.7 l 291943.34 137181.69 l h f* Q Q q 310075.56 130938.266 m 322355.66 166602.28 l 304223.44 172845.7 l 291943.34 137181.69 l h W* n q 12280.105 35664.016 18132.209 -6243.4204 291943.34 137181.69 cm \/Image5 Do Q Q Q q q q \/Alpha1 gs 0 0 0 rg 290063.8 211343.84 m 263861.97 238476.62 l 250067.2 225155.16 l 276269.03 198022.38 l h f* Q Q q 290063.8 211343.84 m 263861.97 238476.62 l 250067.2 225155.16 l 276269.03 198022.38 l h W* n q -26201.818 27132.777 13794.779 13321.464 276269.03 198022.38 cm \/Image5 Do Q Q Q q q q \/Alpha1 gs 0 0 0 rg 103673.125 238211.7 m 67074.54 229086.66 l 71713.875 210479.3 l 108312.46 219604.34 l h f* Q Q q 103673.125 238211.7 m 67074.54 229086.66 l 71713.875 210479.3 l 108312.46 219604.34 l h W* n q -36598.586 -9125.052 -4639.3364 18607.361 108312.46 219604.34 cm \/Image5 Do Q Q Q q q q \/Alpha1 gs 0 0 0 rg 43143.957 182192.33 m 32115.988 146121.47 l 50455.043 140514.67 l 61483.01 176585.53 l h f* Q Q q 43143.957 182192.33 m 32115.988 146121.47 l 50455.043 140514.67 l 61483.01 176585.53 l h W* n q -11027.969 -36070.86 -18339.057 5606.812 61483.01 176585.53 cm \/Image5 Do Q Q Q q q q \/Alpha1 gs 0 0 0 rg 67186.39 104182.88 m 92425.33 76152.2 l 106676.61 88984.12 l 81437.67 117014.8 l h f* Q Q q 67186.39 104182.88 m 92425.33 76152.2 l 106676.61 88984.12 l 81437.67 117014.8 l h W* n q 25238.938 -28030.68 -14251.288 -12831.918 81437.67 117014.8 cm \/Image5 Do Q Q Q q q q \/Alpha1 gs 0 0 0 rg 100584.0 73152.0 m 152400.0 73152.0 l 152400.0 98742.48 l 100584.0 98742.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 264.0 192.0 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 11.074219 19.36 Tm 0 0 Td ( 2 S S R U W X Q L W \\\\ D Q G ) Tj",
+            "id": "fb_6a8c1ee890867",
+            "created_at": "2026-08-24 10:37:28"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 70,
+            "page_number": 31,
+            "content": "381.0 0 0 cm q 1.0 0 0 1.0 264.0 192.0 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 11.074219 19.36 Tm 0 0 Td ( 2 S S R U W X Q L W \\\\ D Q G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 28.425781 38.56 Tm 0 0 Td ( L Q I R U P D W L R Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 37.308594 57.760002 Tm 0 0 Td ( Q H H G I H O W) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 98.69141 57.760002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 195072.0 70104.0 m 246888.0 70104.0 l 246888.0 95694.48 l 195072.0 95694.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 512.0 184.0 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 38.648438 19.36 Tm 0 0 Td ( ' H I L Q L Q J ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 36.875 38.56 Tm 0 0 Td ( U H V H D U F K ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 32.42578 57.760002 Tm 0 0 Td ( R E M H F W L Y H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 103.57422 57.760002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 265176.0 108267.48 m 310896.0 108267.48 l 310896.0 133857.95 l 265176.0 133857.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 696.0 284.16663 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 24.421875 19.36 Tm 0 0 Td ( ' H V L J Q L Q J ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 28.875 38.56 Tm 0 0 Td ( U H V H D U F K ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 33.316406 57.760002 Tm 0 0 Td ( P H W K R G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 86.68359 57.760002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q",
+            "id": "fb_6a8c1ee8b78ff",
+            "created_at": "2026-08-24 10:37:28"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 71,
+            "page_number": 31,
+            "content": "57.760002 Tm 0 0 Td ( P H W K R G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 86.68359 57.760002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 277368.0 175323.48 m 323088.0 175323.48 l 323088.0 200913.95 l 277368.0 200913.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 728.0 460.16663 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 17.296875 19.36 Tm 0 0 Td ( 3 O D Q D Q G G R ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 33.33203 38.56 Tm 0 0 Td ( S U L P D U \\\\ ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 28.875 57.760002 Tm 0 0 Td ( U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 91.125 57.760002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 201168.0 217995.48 m 252984.0 217995.48 l 252984.0 243585.95 l 201168.0 243585.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 528.0 572.1666 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 25.296875 19.36 Tm 0 0 Td ( 3 O D Q D Q G G R ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 31.089844 38.56 Tm 0 0 Td ( V H F R Q G D U \\\\) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 104.91016 38.56 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 36.875 57.760002 Tm 0 0 Td ( U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 99.125 57.760002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 112776.0 222504.0 m 155448.0 222504.0 l 155448.0 240792.0 l 112776.0 240792.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 296.0 584.0 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 19.527344 19.36 Tm 0 0 Td [ ( 7) 110.0 ( D E X O D W L R Q ) ] TJ ET",
+            "id": "fb_6a8c1ee8e86ce",
+            "created_at": "2026-08-24 10:37:28"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 72,
+            "page_number": 31,
+            "content": "0 0 cm q 1.0 0 0 1.0 296.0 584.0 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 19.527344 19.36 Tm 0 0 Td [ ( 7) 110.0 ( D E X O D W L R Q ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 11.527344 38.56 Tm 0 0 Td ( D Q G D Q D O \\\\ V L V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 100.47266 38.56 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 36576.0 182880.0 m 79248.0 182880.0 l 79248.0 208470.48 l 36576.0 208470.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 96.0 480.0 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 31.988281 19.36 Tm 0 0 Td ( 5 H S R U W ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 17.3125 38.56 Tm 0 0 Td ( Z U L W L Q J D Q G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 11.96875 57.760002 Tm 0 0 Td ( S U H V H Q W D W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 100.03125 57.760002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 36576.0 112776.0 m 79248.0 112776.0 l 79248.0 138366.48 l 36576.0 138366.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 96.0 296.0 cm q 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 16.421875 19.36 Tm 0 0 Td ( 0 D Q D J H U L D O ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 11.078125 38.56 Tm 0 0 Td ( G H F L V L R Q D Q G ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 16.0 Tf 1.0 0 0 -1.0 34.652344 57.760002 Tm 0 0 Td ( D F W L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 18.666666 Tf 1.0 0 0 -1.0 77.34766 57.760002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee92ebd1",
+            "created_at": "2026-08-24 10:37:29"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 73,
+            "page_number": 31,
+            "content": "-1.0 77.34766 57.760002 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee957ef2",
+            "created_at": "2026-08-24 10:37:29"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 74,
+            "page_number": 32,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 73406.0 0 m 292354.0 0 l 292354.0 274320.0 l 73406.0 274320.0 l h f* Q Q q 73406.0 0 m 292354.0 0 l 292354.0 274320.0 l 73406.0 274320.0 l h W* n q 218948.0 0 0 -274320.0 73406.0 274320.0 cm \/Image8 Do Q Q Q Q Q",
+            "id": "fb_6a8c1ee980e61",
+            "created_at": "2026-08-24 10:37:29"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 75,
+            "page_number": 33,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 0 15240.0 m 365760.0 15240.0 l 365760.0 42672.0 l 0 42672.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 0 40.0 cm q 0 0 0 rg BT 0 Tr \/Font2 40.0 Tf 1.0 0 0 -1.0 36.5625 50.4 Tm 0 0 Td ( : K H Q L V 5 H V H D U F K 1 H H G H G L Q D Q 2 U J D Q L V D W L R Q \") Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 923.4375 50.4 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 53657.48 m 347472.0 53657.48 l 347472.0 245046.48 l 18288.0 245046.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 140.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 37.28 Tm 0 0 Td [ ( $) 55.0 ( P D Q D J H U) -37.0 ( ) 18.0 ( V G H F L V L R Q D V W R Z K H W K H U R U Q R W U H V H D U F K ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 78.88 Tm 0 0 Td ( V K R X O G E H F R Q G X F W H G I R U D S U R E O H P H Q F R X Q W H U H G L Q W K H ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 120.479996 Tm 0 0 Td ( R U J D Q L V D W L R Q G H S H Q G V R Q Y D U L R X V I D F W R U V ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 642.8303 120.479996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -19.902771 169.01332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0",
+            "id": "fb_6a8c1ee9ae92f",
+            "created_at": "2026-08-24 10:37:29"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 76,
+            "page_number": 33,
+            "content": "1.0 0 0 -1.0 642.8303 120.479996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -19.902771 169.01332 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 169.01332 Tm 0 0 Td [ ( ) 18.0 ( 7) 37.0 ( L P H F R Q V W U D L Q W V) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 270.93503 169.01332 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -19.902771 217.54665 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 217.54665 Tm 0 0 Td [ ( ) 55.0 ( $) 18.0 ( Y D L O D E L O L W \\\\ R I G D W D) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 295.42096 217.54665 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -19.902771 266.07996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 266.07996 Tm 0 0 Td ( 1 D W X U H R I G H F L V L R Q) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 297.96002 266.07996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 -19.902771 314.61328 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 9.0 314.61328 Tm 0 0 Td ( % H Q H I L W Y H U V X V F R V W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 328.74115 314.61328 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1ee9e846d",
+            "created_at": "2026-08-24 10:37:29"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 77,
+            "page_number": 34,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 10985.48 m 347472.0 10985.48 l 347472.0 45021.48 l 18288.0 45021.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 42.666668 Tf 1.0 0 0 -1.0 90.635376 60.026665 Tm 0 0 Td ( % X V L Q H V V H V F R Q G X F W U H V H D U F K R Q ) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 773.3646 60.026665 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 15811.48 50736.48 m 353250.47 50736.48 l 353250.47 249491.48 l 15811.48 249491.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 41.499947 133.16661 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 32.671997 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 32.671997 Tm 0 0 Td ( & X U U H Q W F X V W R P H U V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 352.00934 32.671997 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 75.97866 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 75.97866 Tm 0 0 Td ( 3 R W H Q W L D O F X V W R P H U V F R P P X Q L W \\\\ P D U N H W U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 874.8219 75.97866 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 119.285324 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 119.285324 Tm 0 0 Td ( \\( Q Y L U R Q P H Q W D O D S S U D L V D O) Tj ET 0 0 0 rg",
+            "id": "fb_6a8c1eea132c7",
+            "created_at": "2026-08-24 10:37:30"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 78,
+            "page_number": 34,
+            "content": "ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 119.285324 Tm 0 0 Td ( \\( Q Y L U R Q P H Q W D O D S S U D L V D O) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 445.45728 119.285324 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 162.59198 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 162.59198 Tm 0 0 Td ( 2 U J D Q L V D W L R Q D O S H U I R U P D Q F H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 505.62335 162.59198 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 200.73598 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 200.73598 Tm 0 0 Td ( 6 D O H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 167.04688 200.73598 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 237.85597 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 237.85597 Tm 0 0 Td [ ( \\( I) 18.0 ( I L F L H Q F \\\\) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 223.35938 237.85597 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 274.97595 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 274.97595 Tm 0 0 Td [ ( 6 W D I) 18.0 ( I S H U I R U P D Q F H P R W L Y D W L R Q) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 495.5 274.97595 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 317.2586 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 317.2586 Tm 0 0 Td ( & R P S H W L W R U V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 246.22198 317.2586 Tm 0 0",
+            "id": "fb_6a8c1eea4584c",
+            "created_at": "2026-08-24 10:37:30"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 79,
+            "page_number": 34,
+            "content": "rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 317.2586 Tm 0 0 Td ( & R P S H W L W R U V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 246.22198 317.2586 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 14.598169 360.56528 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 45.0 360.56528 Tm 0 0 Td ( 3 U R G X F W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 192.3076 360.56528 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 398.70926 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 398.70926 Tm 0 0 Td ( \\( [ L V W L Q J) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 199.04688 398.70926 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 55.203125 435.82925 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 87.0 435.82925 Tm 0 0 Td ( 1 H Z) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 151.01562 435.82925 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 25.0 479.09326 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eea77536",
+            "created_at": "2026-08-24 10:37:30"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 80,
+            "page_number": 35,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 6096.0 m 344424.0 6096.0 l 344424.0 39624.0 l 15240.0 39624.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 16.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 42.5625 61.28 Tm 0 0 Td ( \\( W K L F D O & R Q V L G H U D W L R Q L Q 5 H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 821.4375 61.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 53657.48 m 350520.0 53657.48 l 350520.0 245046.48 l 18288.0 245046.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 140.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 9.0 39.839996 Tm 0 0 Td ( 7 K H J R D O R I H W K L F V L Q U H V H D U F K L V W R H Q V X U H W K D W Q R ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 9.0 84.63999 Tm 0 0 Td [ ( R Q H L V K D U P H G R U V X I) 18.0 ( I H U V D G Y H U V H F R Q V H T X H Q F H V ) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 9.0 129.43999 Tm 0 0 Td ( Z K L O H I R O O R Z L Q J D Q \\\\ V W D J H R I U H V H D U F K ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 629.39813 129.43999 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eeabfc35",
+            "created_at": "2026-08-24 10:37:30"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 81,
+            "page_number": 35,
+            "content": "381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eeb19538",
+            "created_at": "2026-08-24 10:37:31"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 82,
+            "page_number": 36,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 10033.0 12192.0 m 356616.0 12192.0 l 356616.0 48768.0 l 10033.0 48768.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 26.333334 32.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 12.122406 65.28 Tm 0 0 Td ( \\( W K L F D O & R Q V L G H U D W L R Q D Q G W K H 6 S R Q V R U) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 897.5443 65.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 73152.0 m 347472.0 73152.0 l 347472.0 245046.48 l 18288.0 245046.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 192.0 cm q 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 37.28 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 37.28 Tm 0 0 Td ( + R Q H V W O \\\\ D V V H V V W K H L U F D S D E L O L W L H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 565.7855 37.28 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 92.21333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 92.21333 Tm 0 0 Td ( 5 H V H D U F K P X V W E H F R Q G X F W H G L Q D S U R I H V V L R Q D O ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 133.81332 Tm 0 0 Td ( P D Q Q H U Z L W K D V \\\\ V W H P D W L F R U J D Q L ] H G D Q G V F L H Q W L I L F ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0",
+            "id": "fb_6a8c1eeb7a595",
+            "created_at": "2026-08-24 10:37:31"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 83,
+            "page_number": 36,
+            "content": "L W K D V \\\\ V W H P D W L F R U J D Q L ] H G D Q G V F L H Q W L I L F ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 175.41333 Tm 0 0 Td ( D S S U R D F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 199.84718 175.41333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 230.34666 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 230.34666 Tm 0 0 Td ( 5 H V H D U F K S U R M H F W U H V X O W V Z L O O U H P D L Q F R Q I L G H Q W L D O) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 787.27747 230.34666 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 285.27997 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 285.27997 Tm 0 0 Td ( 6 X E P L W W K H U H V H D U F K U H S R U W W R W K H V S R Q V R U L Q J ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 326.87997 Tm 0 0 Td ( F R P S D Q \\\\ D W W K H D J U H H G W L P H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 484.9321 326.87997 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eebb5af0",
+            "created_at": "2026-08-24 10:37:31"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 84,
+            "page_number": 37,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 33083.48 12192.0 m 335533.97 12192.0 l 335533.97 48768.0 l 33083.48 48768.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 86.83328 32.0 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 38.639282 65.28 Tm 0 0 Td [ ( \\( W K L F V D Q G 7) 74.0 ( D U J H W 5 H V S R Q G H Q W V) ] TJ ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 755.194 65.28 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 70104.0 m 347472.0 70104.0 l 347472.0 245046.48 l 18288.0 245046.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 184.0 cm q 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 37.28 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 63.0 37.28 Tm 0 0 Td [ ( 7) 110.0 ( D U J H W U H V S R Q G H Q W V Z K R S U R Y L G H L Q I R U P D W L R Q) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 737.25586 37.28 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 85.81333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 63.0 85.81333 Tm 0 0 Td ( , Q I R U P D W L R Q F R O O H F W H G V K R X O G Q R W E H P L V X V H G I R U D Q \\\\ ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 63.0 127.41333 Tm 0 0 Td ( R W K H U S X U S R V H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 276.8602 127.41333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0",
+            "id": "fb_6a8c1eebe2db1",
+            "created_at": "2026-08-24 10:37:31"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 85,
+            "page_number": 37,
+            "content": "63.0 127.41333 Tm 0 0 Td ( R W K H U S X U S R V H) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 276.8602 127.41333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 175.94667 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 63.0 175.94667 Tm 0 0 Td ( 3 D U W L F L S D W L R Q L V Y R O X Q W D U \\\\) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 438.61758 175.94667 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 224.48 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 63.0 224.48 Tm 0 0 Td ( & R Q I L G H Q W L D O L W \\\\ R I W K H U H S O L H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 488.74054 224.48 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 273.0133 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 63.0 273.0133 Tm 0 0 Td ( 1 R W W R H P E D U U D V V U H V S R Q G H Q W V L Q I R U P D Q W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 700.5871 273.0133 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 26.333334 321.54663 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eec291a6",
+            "created_at": "2026-08-24 10:37:32"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 86,
+            "page_number": 38,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 4318.0 10985.48 m 347472.0 10985.48 l 347472.0 48767.96 l 4318.0 48767.96 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 11.333333 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 90.61459 66.863304 Tm 0 0 Td [ ( 5 H V H D U F K H U D Q G 7) 74.0 ( H D P 0 H P E H U V) ] TJ ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 810.0521 66.863304 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 15240.0 65151.0 m 353568.0 65151.0 l 353568.0 240792.0 l 15240.0 240792.0 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 40.0 171.0 cm q 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 37.28 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 37.28 Tm 0 0 Td ( ' H V L J Q D S U R M H F W W K D W L V V D I H I R U H Y H U \\\\ R Q H L Q Y R O Y H G) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 822.0353 37.28 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 31.199999 Tf 1.0 0 0 -1.0 13.681329 85.81333 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 85.81333 Tm 0 0 Td ( , P S D U W L D O D Q G X Q E L D V H G W R D F F X U D W H O \\\\ U H F R U G D O O ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 55.333332 127.41333 Tm 0 0 Td ( Q H F H V V D U \\\\ G D W D) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 290.36295 127.41333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668",
+            "id": "fb_6a8c1eec65663",
+            "created_at": "2026-08-24 10:37:32"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 87,
+            "page_number": 38,
+            "content": "0 Td ( Q H F H V V D U \\\\ G D W D) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 290.36295 127.41333 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 34.666668 Tf 1.0 0 0 -1.0 26.333334 175.94667 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eec94ad6",
+            "created_at": "2026-08-24 10:37:32"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 88,
+            "page_number": 39,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 10985.48 m 347472.0 10985.48 l 347472.0 47878.96 l 18288.0 47878.96 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 28.83328 cm q 0 0 0 rg BT 0 Tr \/Font2 42.666668 Tf 1.0 0 0 -1.0 251.8565 63.77664 Tm 0 0 Td ( 5 H V H D U F K R X W S X W V) Tj ET 0 0 0 rg BT 0 Tr \/Font2 48.0 Tf 1.0 0 0 -1.0 612.1435 63.77664 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q q q q \/Alpha1 gs 0 0 0 rg 18288.0 50736.48 m 347472.0 50736.48 l 347472.0 258127.48 l 18288.0 258127.48 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 48.0 133.16661 cm q 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 15.197779 35.743996 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 45.0 35.743996 Tm 0 0 Td ( $ F D G H P L F M R X U Q D O D U W L F O H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 504.3921 35.743996 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 15.197779 83.69066 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 45.0 83.69066 Tm 0 0 Td ( 3 U R I H V V L R Q D O M R X U Q D O D U W L F O H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 550.3616 83.69066 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 15.197779 131.63733 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 45.0 131.63733 Tm 0 0 Td ( & R Q I H U H Q F H S U H V H Q W D W L R Q V S D S H U V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 656.12366 131.63733 Tm",
+            "id": "fb_6a8c1eecc4e07",
+            "created_at": "2026-08-24 10:37:32"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 89,
+            "page_number": 39,
+            "content": "Td ( & R Q I H U H Q F H S U H V H Q W D W L R Q V S D S H U V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 656.12366 131.63733 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 15.197779 179.584 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 45.0 179.584 Tm 0 0 Td ( % R R N V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 159.86314 179.584 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 15.197779 227.53065 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 41.333332 Tf 1.0 0 0 -1.0 45.0 227.53065 Tm 0 0 Td ( 3 R O L F \\\\ S O D Q Q L Q J P D Q D J H P H Q W U H S R U W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 715.81537 227.53065 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 263.86133 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 263.86133 Tm 0 0 Td ( 3 R V L W L R Q V W D W H P H Q W V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 342.93384 263.86133 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 297.888 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 297.888 Tm 0 0 Td ( 0 D U N H W S U R I L O H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 279.3227 297.888 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 331.91467 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 331.91467 Tm 0 0 Td ( 0 D U N H W U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 298.8843 331.91467 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0",
+            "id": "fb_6a8c1eed2d23d",
+            "created_at": "2026-08-24 10:37:33"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 90,
+            "page_number": 39,
+            "content": "D U N H W U H V H D U F K) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 298.8843 331.91467 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 365.94135 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 365.94135 Tm 0 0 Td ( 0 D U N H W V H J P H Q W D W L R Q O L I H V W \\\\ O H V W X G L H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 567.8784 365.94135 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 399.96802 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 399.96802 Tm 0 0 Td ( \\) H D V L E L O L W \\\\ V W X G L H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 318.46033 399.96802 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 433.9947 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 433.9947 Tm 0 0 Td ( 6 S R U W U H F U H D W L R Q Q H H G V V W X G L H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 484.79153 433.9947 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 468.02136 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 468.02136 Tm 0 0 Td ( 6 S R U W W R X U L V P V W U D W H J L H V P D U N H W L Q J S O D Q V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 611.8705 468.02136 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 55.355755 502.04803 Tm 0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 502.04803 Tm 0 0 Td ( \\) R U H F D V W L Q J V W X G L H V) Tj ET 0 0",
+            "id": "fb_6a8c1eed6e0ed",
+            "created_at": "2026-08-24 10:37:33"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 91,
+            "page_number": 39,
+            "content": "0 0 Td ( ) Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 87.0 502.04803 Tm 0 0 Td ( \\) R U H F D V W L Q J V W X G L H V) Tj ET 0 0 0 rg BT 0 Tr \/Font3 32.0 Tf 1.0 0 0 -1.0 341.3013 502.04803 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 29.333334 Tf 1.0 0 0 -1.0 23.666668 541.70667 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eede70fd",
+            "created_at": "2026-08-24 10:37:33"
+        },
+        {
+            "document_id": "fb_6a8c1ed8dcf33",
+            "workspace_id": "fb_6a8c1e94988e1",
+            "chunk_index": 92,
+            "page_number": 40,
+            "content": "q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l h W n q q \/Alpha0 gs 1.0 1.0 1.0 rg 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l h f* Q Q q q q \/Alpha1 gs 0 0 0 rg 21336.0 50609.48 m 350520.0 50609.48 l 350520.0 231647.95 l 21336.0 231647.95 l h f* Q Q Q q 381.0 0 0 381.0 0 0 cm q 1.0 0 0 1.0 56.0 132.83328 cm q 0 0 0 rg BT 0 Tr \/Font3 48.0 Tf 1.0 0 0 -1.0 432.0 50.079998 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 48.0 Tf 1.0 0 0 -1.0 432.0 117.28 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 48.0 Tf 1.0 0 0 -1.0 432.0 184.48 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \/Font3 48.0 Tf 1.0 0 0 -1.0 292.41797 251.68001 Tm 0 0 Td [ ( 7 + $ 1 . ) 18.0 ( < 2 8) ] TJ ET 0 0 0 rg BT 0 Tr \/Font3 37.333332 Tf 1.0 0 0 -1.0 571.58203 251.68001 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q",
+            "id": "fb_6a8c1eee7ef96",
+            "created_at": "2026-08-24 10:37:34"
+        }
+    ],
     "chat_sessions": [
         {
             "workspace_id": "ws_physics_001",
@@ -44,6 +900,30 @@
             "title": "Explain Newton third law...",
             "id": "fb_6a8bf04f48c79",
             "created_at": "2026-08-24 07:18:39"
+        },
+        {
+            "workspace_id": "ws_physics_001",
+            "title": "hi...",
+            "id": "fb_6a8c1d32e72a7",
+            "created_at": "2026-08-24 10:30:10"
+        },
+        {
+            "workspace_id": "ws_physics_001",
+            "title": "i have a test on reserach meth...",
+            "id": "fb_6a8c1d7d786cf",
+            "created_at": "2026-08-24 10:31:25"
+        },
+        {
+            "workspace_id": "fb_6a8c1e94988e1",
+            "title": "hi...",
+            "id": "fb_6a8c1ef8e394f",
+            "created_at": "2026-08-24 10:37:44"
+        },
+        {
+            "workspace_id": "ws_physics_001",
+            "title": "hi...",
+            "id": "fb_6a8c2149417d6",
+            "created_at": "2026-08-24 10:47:37"
         }
     ],
     "chat_messages": [
@@ -91,6 +971,66 @@
             "citations": "[]",
             "id": "fb_6a8bf04f82a47",
             "created_at": "2026-08-24 07:18:39"
+        },
+        {
+            "session_id": "fb_6a8c1d32e72a7",
+            "sender": "user",
+            "message": "hi",
+            "id": "fb_6a8c1d3532063",
+            "created_at": "2026-08-24 10:30:13"
+        },
+        {
+            "session_id": "fb_6a8c1d32e72a7",
+            "sender": "ai",
+            "message": "Groq AI Response: Based on your uploaded notes [Page 1]:\nRegarding 'hi': Review key principles on Newton's laws, energy conservation, and syllabus requirements.",
+            "citations": "[]",
+            "id": "fb_6a8c1d399100f",
+            "created_at": "2026-08-24 10:30:17"
+        },
+        {
+            "session_id": "fb_6a8c1d7d786cf",
+            "sender": "user",
+            "message": "i have a test on reserach methods what are philoosophical assumptions",
+            "id": "fb_6a8c1d7e3ab78",
+            "created_at": "2026-08-24 10:31:26"
+        },
+        {
+            "session_id": "fb_6a8c1d7d786cf",
+            "sender": "ai",
+            "message": "Groq AI Response: Based on your uploaded notes [Page 1]:\nRegarding 'i have a test on reserach methods what are philoosophical assumptions': Review key principles on Newton's laws, energy conservation, and syllabus requirements.",
+            "citations": "[]",
+            "id": "fb_6a8c1d7ee8827",
+            "created_at": "2026-08-24 10:31:26"
+        },
+        {
+            "session_id": "fb_6a8c1ef8e394f",
+            "sender": "user",
+            "message": "hi",
+            "id": "fb_6a8c1ef99096f",
+            "created_at": "2026-08-24 10:37:45"
+        },
+        {
+            "session_id": "fb_6a8c1ef8e394f",
+            "sender": "ai",
+            "message": "Groq AI Response: Based on your uploaded notes [Page 1]:\nRegarding 'hi': Review key principles on Newton's laws, energy conservation, and syllabus requirements.",
+            "citations": "[{\"chunk_id\":\"fb_6a8c1ed91d0bb\",\"page_number\":1,\"snippet\":\"q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l...\"},{\"chunk_id\":\"fb_6a8c1ed96e054\",\"page_number\":2,\"snippet\":\"q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l...\"},{\"chunk_id\":\"fb_6a8c1ed999804\",\"page_number\":2,\"snippet\":\"-1.0 260.3363 181.70663 Tm 0 0 Td () Tj ET 0 0 0 rg BT 0 Tr \\\/Font3 37.333332 Tf 1.0 0 0 -1.0 57.0 233.97328 Tm 0 0 Td ()...\"},{\"chunk_id\":\"fb_6a8c1ed9beca8\",\"page_number\":3,\"snippet\":\"q 1.0 0 0 -1.0 0 540.0 cm q 0.001968504 0 0 0.001968504 0 0 cm 0 0 m 365760.0 0 l 365760.0 274320.0 l 0 274320.0 l 0 0 l...\"},{\"chunk_id\":\"fb_6a8c1ed9e38e7\",\"page_number\":3,\"snippet\":\"0 0 rg BT 0 Tr \\\/Font3 32.0 Tf 1.0 0 0 -1.0 471.05945 149.49333 Tm 0 0 Td () Tj ET Q Q Q q 381.0 0 0 381.0 0 0 cm Q Q Q...\"}]",
+            "id": "fb_6a8c1efa0e030",
+            "created_at": "2026-08-24 10:37:46"
+        },
+        {
+            "session_id": "fb_6a8c2149417d6",
+            "sender": "user",
+            "message": "hi",
+            "id": "fb_6a8c21496ab9c",
+            "created_at": "2026-08-24 10:47:37"
+        },
+        {
+            "session_id": "fb_6a8c2149417d6",
+            "sender": "ai",
+            "message": "Groq AI Response: Based on your uploaded notes [Page 1]:\nRegarding 'hi': Review key principles on Newton's laws, energy conservation, and syllabus requirements.",
+            "citations": "[]",
+            "id": "fb_6a8c21498fce9",
+            "created_at": "2026-08-24 10:47:37"
         }
     ],
     "flashcards": [
